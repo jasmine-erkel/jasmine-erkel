@@ -65,6 +65,7 @@ Happy to discuss either in detail in an interview.
 ## Get in Touch
 
 - 📧 **Email:** [jasmine@erkel.com](mailto:jasmine@erkel.com)
+- 💼 **LinkedIn:** [linkedin.com/in/jasmineerkel](https://www.linkedin.com/in/jasmineerkel)
 - 💻 **GitHub:** [@jasmine-erkel](https://github.com/jasmine-erkel)
 
 If you're hiring for a role that combines software craft with serious use of AI tools, I'd love to hear from you.
